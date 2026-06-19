@@ -1,0 +1,6 @@
+Email Verification Guide
+
+1. Open the verification email.
+2. Click the verification link.
+3. Login again after verification.
+4. Check spam folder if email is not received.

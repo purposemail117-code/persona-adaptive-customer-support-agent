@@ -1,0 +1,6 @@
+Payment Failure Guide
+
+1. Verify card details.
+2. Check account balance.
+3. Retry payment after a few minutes.
+4. Contact your bank if payment continues to fail.

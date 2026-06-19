@@ -1,0 +1,7 @@
+Subscription Cancellation
+
+1. Go to Account Settings.
+2. Select Subscription.
+3. Click Cancel Subscription.
+4. Confirm cancellation.
+5. A confirmation email will be sent.

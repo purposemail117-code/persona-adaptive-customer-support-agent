@@ -1,0 +1,6 @@
+Account Lockout Policy
+
+1. Accounts are locked after 5 failed login attempts.
+2. Wait 30 minutes before retrying.
+3. Reset your password if needed.
+4. Contact support for assistance.

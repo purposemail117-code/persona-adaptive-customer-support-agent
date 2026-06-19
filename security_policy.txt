@@ -1,0 +1,6 @@
+Security Policy
+
+1. Never share passwords.
+2. Enable two-factor authentication.
+3. Use strong passwords.
+4. Report suspicious activity immediately.

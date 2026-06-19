@@ -1,0 +1,7 @@
+API Authentication Guide
+
+1. Use a valid API key.
+2. Include the Authorization header.
+3. Invalid credentials may return HTTP 401.
+4. Expired tokens must be regenerated.
+5. Verify API permissions before making requests.
